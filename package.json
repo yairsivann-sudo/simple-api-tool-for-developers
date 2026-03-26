@@ -1,0 +1,48 @@
+{
+  "name": "simple-api-tool",
+  "version": "1.0.0",
+  "description": "A simple API testing and documentation tool for developers",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "db:migrate": "node scripts/migrate.js"
+  },
+  "dependencies": {
+    "next": "^14.0.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "sqlite3": "^5.1.6",
+    "sqlite": "^5.1.1",
+    "stripe": "^14.5.0",
+    "micro": "^10.0.1",
+    "axios": "^1.6.0",
+    "lucide-react": "^0.294.0",
+    "@headlessui/react": "^1.7.17",
+    "clsx": "^2.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/react": "^18.0.0",
+    "@types/react-dom": "^18.0.0",
+    "autoprefixer": "^10.4.16",
+    "eslint": "^8.0.0",
+    "eslint-config-next": "^14.0.0",
+    "postcss": "^8.4.31",
+    "tailwindcss": "^3.3.0"
+  },
+  "keywords": [
+    "api",
+    "testing",
+    "developer-tools",
+    "documentation",
+    "rest-api"
+  ],
+  "author": "The Hive",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
